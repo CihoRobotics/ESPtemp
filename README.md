@@ -21,10 +21,10 @@ and of course:
 Connect your AHT20+BMP280 sensor and esp32 C3 supermini with the breadboard wires onto the breadboard.
 
 The default pins are these:
--VCC: 3V3
--GND: GND
--SDA: GPIO 4
--SCL: GPIO 5
+- VCC: 3V3
+- GND: GND
+- SDA: GPIO 4
+- SCL: GPIO 5
 (but feel free to choose another pins if you'd like 😄)
 
 
