@@ -11,5 +11,3 @@ If you want to build this project there are the ingredients:
 
 and of course:
 - the 3d printed parts 😉
-
-IMG_20261231_203954.jpg.jpeg
