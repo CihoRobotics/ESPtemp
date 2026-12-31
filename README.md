@@ -41,8 +41,8 @@ The default pins are these:
 3.
 If all these steps work and your device shows up on the discovery page in home assistant (and set up and can read the real infos), 
 then you are ready to make it more aesthetically pleasing and 3d print the parts here on makerworld or printables:
-Makerworld: https://makerworld.com/en/models/3991863-esp-temp#profileId-4663267 
-Printables: https://www.printables.com/model/1993313-esptemp-v1 
+- Makerworld: https://makerworld.com/en/models/3991863-esp-temp#profileId-4663267 
+- Printables: https://www.printables.com/model/1993313-esptemp-v1 
 
 --And that's it, enjoy your new 3 in 1 fully local ESPtemp 🎉
 Also, star this repo to support my work, pleaseeeeee🥺
