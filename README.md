@@ -30,10 +30,10 @@ The default pins are these:
 
 
 2.
-1. Put the code from my repo to the ESPHome Builder on Home Assistant
-2. Change the wifi and password to your routers wifi and password
-3. If you would like: change the password or name of the fallback Accesspoint
-(4. And if you have different GPIO pins for the sensor, go ahead and change them too)
+1.Put the code from my repo to the ESPHome Builder on Home Assistant
+2.Change the wifi and password to your routers wifi and password
+3.If you would like: change the password or name of the fallback Accesspoint
+(4.And if you have different GPIO pins for the sensor, go ahead and change them too)
 --Finally, compile it and flash it to your esp32 with  https://web.esphome.io/.
 
 
