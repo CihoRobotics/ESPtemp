@@ -1,0 +1,50 @@
+esphome:
+  name: esptemp
+
+esp32:
+  board: esp32-c3-devkitm-1
+  variant: esp32c3
+  framework:
+    type: esp-idf
+
+wifi:
+  ssid: -your wifi ssid here-
+  password: -your wifi password here-
+  ap:
+    ssid: "ESPtemp fallback AP"
+    password: "esptemp123"
+
+api:
+
+captive_portal:
+
+logger:
+
+ota:
+  - platform: esphome
+
+# I2C Bus Setup
+i2c:
+  sda: GPIO4        # change here if you have another GPIO pin for the SDA
+  scl: GPIO5        # change here if you have another GPIO pin for the SCL
+  scan: true
+
+sensor:
+  # BMP280
+  - platform: bmp280_i2c
+    address: 0x77
+    temperature:
+      name: "BMP280 Temperature"
+    pressure:
+      name: "Pressure"
+    update_interval: 10s
+
+  # AHT20
+  - platform: aht10
+    variant: AHT20
+    address: 0x38
+    temperature:
+      name: "AHT20 Temperature"
+    humidity:
+      name: "Humidity"
+    update_interval: 10s
