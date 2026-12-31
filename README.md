@@ -4,9 +4,10 @@ This is my open source, super easy 3 in 1 esp32 temperature, humidity and pressu
 
 If you want to build this project there are the ingredients:
 
--ESP32 C3 supermini
--mini breadboard
--AHT20+BMP280 i2c sensor
+- ESP32 C3 supermini
+- mini breadboard
+- AHT20+BMP280 i2c sensor
+- some breadboard wires
 
--some breadboard wires
-and of course: -the 3d printed parts 😉
+and of course:
+- the 3d printed parts 😉
