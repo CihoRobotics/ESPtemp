@@ -34,7 +34,7 @@ The default pins are these:
 2.Change the wifi and password to your routers wifi and password
 3.If you would like: change the password or name of the fallback Accesspoint
 (4.And if you have different GPIO pins for the sensor, go ahead and change them too)
---Finally, compile it and flash it to your esp32 with  https://web.esphome.io/.
+- Finally, compile it and flash it to your esp32 with  https://web.esphome.io/.
 
 
 
@@ -44,5 +44,5 @@ then you are ready to make it more aesthetically pleasing and 3d print the parts
 - Makerworld: https://makerworld.com/en/models/3991863-esp-temp#profileId-4663267 
 - Printables: https://www.printables.com/model/1993313-esptemp-v1 
 
---And that's it, enjoy your new 3 in 1 fully local ESPtemp 🎉
-Also, star this repo to support my work, pleaseeeeee🥺
+- And that's it, enjoy your new 3 in 1 fully local ESPtemp 🎉
+- Also, star this repo to support my work, pleaseeeeee🥺
